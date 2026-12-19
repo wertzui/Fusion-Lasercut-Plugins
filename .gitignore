@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.bak
+.state.json
+
+# Per-user add-in settings written at runtime
+src/*/*Settings.json

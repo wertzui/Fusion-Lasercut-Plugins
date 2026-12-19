@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <g id="outline" fill="none" stroke-linejoin="round">
+    <polygon stroke="#0b4f8a" stroke-width="2.4" points="7.07,31.75 11.08,26.97 16.6,21.46 27.83,30.88 23.82,35.66 18.3,41.18"/>
+    <polygon stroke="#000000" stroke-width="2.4" points="22.32,36.4 27.83,30.88 46.55,30.88 46.55,37.12 41.04,42.64 22.32,42.64"/>
+    <polygon stroke="#0b4f8a" stroke-width="2.4" points="41.04,36.4 46.55,30.88 57.79,21.46 61.8,26.24 56.28,31.75 45.05,41.18"/>
+  </g>
+  <g id="solid1-blue">
+    <polygon fill="#67b1e6" stroke="#67b1e6" stroke-width="0.3" stroke-linejoin="round" points="7.07,31.75 11.08,26.97 22.32,36.4 18.3,41.18"/>
+    <polygon fill="#4795cc" stroke="#4795cc" stroke-width="0.3" stroke-linejoin="round" points="23.82,35.66 27.83,30.88 22.32,36.4 18.3,41.18"/>
+    <polygon fill="#89cbfa" stroke="#89cbfa" stroke-width="0.3" stroke-linejoin="round" points="16.6,21.46 27.83,30.88 22.32,36.4 11.08,26.97"/>
+  </g>
+  <g id="solid2-gray">
+    <polygon fill="#d9d9d9" stroke="#d9d9d9" stroke-width="0.3" stroke-linejoin="round" points="22.32,42.64 22.32,36.4 41.04,36.4 41.04,42.64"/>
+    <polygon fill="#bbbbbb" stroke="#bbbbbb" stroke-width="0.3" stroke-linejoin="round" points="46.55,37.12 46.55,30.88 41.04,36.4 41.04,42.64"/>
+    <polygon fill="#f3f3f3" stroke="#f3f3f3" stroke-width="0.3" stroke-linejoin="round" points="27.83,30.88 46.55,30.88 41.04,36.4 22.32,36.4"/>
+  </g>
+  <g id="solid3-blue">
+    <polygon fill="#67b1e6" stroke="#67b1e6" stroke-width="0.3" stroke-linejoin="round" points="45.05,41.18 41.04,36.4 52.27,26.97 56.28,31.75"/>
+    <polygon fill="#4795cc" stroke="#4795cc" stroke-width="0.3" stroke-linejoin="round" points="61.8,26.24 57.79,21.46 52.27,26.97 56.28,31.75"/>
+    <polygon fill="#89cbfa" stroke="#89cbfa" stroke-width="0.3" stroke-linejoin="round" points="46.55,30.88 57.79,21.46 52.27,26.97 41.04,36.4"/>
+  </g>
+  <g fill="#ffffff" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+    <polyline fill="none" stroke-width="3.08" points="2.54,33.62 2.6,33.24 2.66,32.86 2.73,32.49 2.81,32.11 2.9,31.74 2.99,31.36 3.09,30.99 3.2,30.63 3.31,30.26 3.43,29.9 3.56,29.54 3.7,29.18 3.84,28.82 3.99,28.47 4.14,28.12 4.31,27.77 4.48,27.43 4.65,27.08 4.83,26.75 5.02,26.41"/>
+    <polygon stroke-width="1.38" points="8.02,20.85 8.2,28.13 1.84,24.7"/>
+    <polyline fill="none" stroke-width="3.08" points="60.81,33.62 60.76,33.24 60.69,32.86 60.62,32.49 60.54,32.11 60.46,31.74 60.36,31.36 60.26,30.99 60.16,30.63 60.04,30.26 59.92,29.9 59.79,29.54 59.66,29.18 59.51,28.82 59.37,28.47 59.21,28.12 59.05,27.77 58.88,27.43 58.7,27.08 58.52,26.75 58.33,26.41"/>
+    <polygon stroke-width="1.38" points="55.33,20.85 61.51,24.7 55.16,28.13"/>
+  </g>
+  <g fill="#000000" stroke="#000000" stroke-linecap="round" stroke-linejoin="round">
+    <polyline fill="none" stroke-width="2.2" points="2.54,33.62 2.6,33.24 2.66,32.86 2.73,32.49 2.81,32.11 2.9,31.74 2.99,31.36 3.09,30.99 3.2,30.63 3.31,30.26 3.43,29.9 3.56,29.54 3.7,29.18 3.84,28.82 3.99,28.47 4.14,28.12 4.31,27.77 4.48,27.43 4.65,27.08 4.83,26.75 5.02,26.41"/>
+    <polygon stroke-width="0.5" points="8.02,20.85 8.2,28.13 1.84,24.7"/>
+    <polyline fill="none" stroke-width="2.2" points="60.81,33.62 60.76,33.24 60.69,32.86 60.62,32.49 60.54,32.11 60.46,31.74 60.36,31.36 60.26,30.99 60.16,30.63 60.04,30.26 59.92,29.9 59.79,29.54 59.66,29.18 59.51,28.82 59.37,28.47 59.21,28.12 59.05,27.77 58.88,27.43 58.7,27.08 58.52,26.75 58.33,26.41"/>
+    <polygon stroke-width="0.5" points="55.33,20.85 61.51,24.7 55.16,28.13"/>
+  </g>
+</svg>

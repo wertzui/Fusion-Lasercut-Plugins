@@ -1,0 +1,13 @@
+{
+    "autodeskProduct": "Fusion360",
+    "type": "addin",
+    "id": "d3f621b7-1108-40b8-8c44-c0a800ca915b",
+    "author": "",
+    "description": {
+        "": "Split a box into three parts (outer / middle / outer) and fold the two outer parts upwards about the cut lines on a selected face, stretching them so their top-view length is preserved."
+    },
+    "version": "1.0.0",
+    "runOnStartup": true,
+    "supportedOS": "windows|mac",
+    "editEnabled": true
+}

@@ -1,0 +1,13 @@
+{
+	"autodeskProduct":	"Fusion360",
+	"type":	"addin",
+	"id":	"",
+	"author":	"",
+	"description":	{
+		"":	"Creates a parametric hollow box with outer walls and a floor, sized by outer or inner width, depth, and height plus a wall thickness."
+	},
+	"version":	"1.0.0",
+	"runOnStartup":	false,
+	"supportedOS":	"windows|mac",
+	"editEnabled":	true
+}
